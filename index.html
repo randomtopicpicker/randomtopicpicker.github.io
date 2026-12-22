@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Topic Picker — Free Random Topic Generator (850 Prompt Cards)</title>
+  <meta name="description" content="Draw from 850 curated prompt cards across 11 decks for impromptu speaking, classroom debates, essays, icebreakers, and Pictionary games online." />
+  <link rel="canonical" href="https://randomtopicpicker.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Random Topic Picker",
+    "url": "https://randomtopicpicker.com/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "description": "Free-to-start random topic generator with 850 prompt cards across 11 decks for impromptu speaking, debate, writing, icebreakers, and Pictionary."
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f7f2e8;
+      --surface: #fffdf8;
+      --ink: #23201a;
+      --muted: #6b655b;
+      --primary: #c8452f;
+      --primary-hover: #a63623;
+      --accent: #1f6f5c;
+      --line: #d9d0bf;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    header {
+      background: rgba(255, 253, 248, 0.92);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 20px;
+    }
+    .nav-links { display: flex; gap: 20px; align-items: center; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--primary); }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fffdf8;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 10px;
+    }
+    .btn:hover { background: var(--primary-hover); }
+    .btn-outline {
+      display: inline-block;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 10px;
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+    main { max-width: 1020px; margin: 0 auto; padding: 54px 24px 72px; }
+    .pill {
+      display: inline-block;
+      background: #e3f1ed;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(34px, 5vw, 50px);
+      line-height: 1.12;
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+    .lead { font-size: 18px; color: var(--muted); max-width: 720px; margin: 0 0 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 48px; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
+      margin: 44px 0 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 6px;
+      display: block;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0 0 12px; font-size: 14.5px; color: var(--muted); }
+    .card a { color: var(--accent); font-weight: 700; text-decoration: none; font-size: 14px; }
+    .card a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="https://randomtopicpicker.com/">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="36" height="48" rx="6" fill="#1F6F5C" transform="rotate(-13 24 34)"/><g transform="rotate(10 40 32)"><rect x="20" y="4" width="39" height="52" rx="6" fill="#C8452F" stroke="#F7F2E8" stroke-width="3"/><path fill="#FFFDF8" d="M39 13 Q41 28 53 30Q41 32 39 47Q37 32 25 30Q37 28 39 13Z"/></g></svg>
+        Random Topic Picker
+      </a>
+      <nav class="nav-links">
+        <a href="#decks">Topic Decks</a>
+        <a href="#resources">Guides</a>
+        <a href="https://github.com/randomtopicpicker/awesome-speaking-and-icebreaker-tools">Awesome List</a>
+        <a class="btn" href="https://randomtopicpicker.com/">Draw a Topic &rarr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="pill">850 Prompt Cards · 11 Decks · Free to Start</span>
+    <h1>Instant Random Topics for Impromptu Speaking, Debate &amp; Icebreakers</h1>
+    <p class="lead">
+      Skip blank-page hesitation. Draw 1, 3, 5, or 10 curated topic cards in one click on <a href="https://randomtopicpicker.com/" style="color:var(--primary);font-weight:700;text-decoration:none;">RandomTopicPicker.com</a>, save favorites, and practice speaking aloud directly in your browser.
+    </p>
+    <div class="actions">
+      <a class="btn" href="https://randomtopicpicker.com/">Open Random Topic Picker</a>
+      <a class="btn-outline" href="https://randomtopicpicker.com/impromptu-topic-generator/">Impromptu Speech Deck</a>
+      <a class="btn-outline" href="https://randomtopicpicker.com/debate-topic-generator/">Debate Deck</a>
+    </div>
+
+    <h2 id="decks">Core Topic Decks</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Speaking &amp; Presenting</span>
+        <h3>Impromptu &amp; Public Speaking</h3>
+        <p>One-minute Toastmasters Table Topics, ESL fluency drills, and classroom presentation prompts with optional AI speaking practice.</p>
+        <a href="https://randomtopicpicker.com/impromptu-topic-generator/">Try Impromptu Generator &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="tag">Writing &amp; Debate</span>
+        <h3>Debate, Essay &amp; Research</h3>
+        <p>Balanced motions for debate clubs plus focused angles for student essays, research papers, and psychology seminars.</p>
+        <a href="https://randomtopicpicker.com/debate-topic-generator/">Try Debate Generator &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="tag">Conversation &amp; Games</span>
+        <h3>Icebreakers &amp; Pictionary</h3>
+        <p>Low-pressure conversation starters for remote meetings and quick word-guessing cards for family or classroom games.</p>
+        <a href="https://randomtopicpicker.com/conversation-topic-generator/">Try Conversation Deck &rarr;</a>
+      </div>
+    </div>
+
+    <h2 id="resources">Guides &amp; Community Resources</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Step-by-Step Tutorial</span>
+        <h3>How to Run a 3-Step Practice Round</h3>
+        <p>Learn how speakers, teachers, and facilitators use random prompt cards for 60-second speeches and group warmups.</p>
+        <a href="https://indie-web-tools.blogspot.com/2026/12/how-to-practice-impromptu-speaking.html">Read the Guide &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="tag">Directory</span>
+        <h3>Google Sites Overview</h3>
+        <p>Quick reference hub mapping all 11 specialized decks by use case plus optional AI speaking upgrades.</p>
+        <a href="https://sites.google.com/view/randomtopicpicker/">Open Sites Overview &rarr;</a>
+      </div>
+      <div class="card">
+        <span class="tag">Open Source</span>
+        <h3>Awesome Speaking &amp; Icebreaker Tools</h3>
+        <p>Curated GitHub collection of public speaking, classroom debate, writing prompt, and team icebreaker utilities.</p>
+        <a href="https://github.com/randomtopicpicker/awesome-speaking-and-icebreaker-tools">Explore on GitHub &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Built by <a href="https://randomtopicpicker.com/">Random Topic Picker</a> · Also explore <a href="https://randomtopicpicker.com/essay-topic-generator/">Essay Topics</a>, <a href="https://randomtopicpicker.com/word-guessing-topic-generator/">Pictionary Words</a>, and <a href="https://randomtopicpicker.com/pricing/">AI Speaking Practice</a>.
+  </footer>
+</body>
+</html>
